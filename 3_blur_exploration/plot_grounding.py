@@ -68,7 +68,7 @@ for m, y in zip(strengths_all, blur_meds):
     else:
         axes[0].annotate(f"{n}/{n_scenes} scenes", (m, 0.1), textcoords="offset points", xytext=(-40, 0), fontsize=8,
                          color="tab:blue")
-axes[0].text(2.3, 0.45, "without grounding: blur not measurable\nfor m >= 2 (the scene is redrawn)",
+axes[0].text(2.3, 0.45, "without grounding:\nblur not measurable\nfor m >= 2 (scene redrawn)",
              color="tab:orange", fontsize=8)
 axes[0].set_ylim(0, 4.3)
 fig.tight_layout()
