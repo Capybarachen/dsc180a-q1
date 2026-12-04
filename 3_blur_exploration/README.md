@@ -27,16 +27,22 @@ I rewrote the pilot code with AI assistance (`grounding.py`) and compared it wit
 - **Color still changed:** At m = 2, 19 out of 20 scenes had ΔE > 4. Only 1 scene passed all preservation checks, and its blur was only 1.4 px.
  
 ## How to Run
- 
-You need Evelyn Zhang's repository (DSC180-Capstone, branch `q2-pareto48`), my reference images and masks, and a Python environment with PyTorch and diffusers. Set the paths in `config.py`, then run:
- 
-```bash
-python calibrate.py         # Experiment A
-python plot.py
-python grounding.py smoke   # Experiment B: compare with the pilot
-python grounding.py run
-python plot_grounding.py
-```
+
+1. **Get the team's code** (Evelyn Zhang's repository, the version I used, commit `4ebf524`):
+   ```bash
+   git clone -b q2-pareto48 https://github.com/evelynzhang5/DSC180-Capstone.git
+   ```
+2. **Install packages** (an NVIDIA GPU is needed for Experiment B): `pip install -r ../requirements.txt`
+3. **Create the reference images and masks** with the pilot scripts. See [`archive/README.md`](archive/README.md).
+4. **Set the paths** in `config.py`: `CAPSTONE` (the repository from step 1) and `P48_OUT` (the output folder from step 3).
+5. **Run:**
+   ```bash
+   python calibrate.py         # Experiment A
+   python plot.py
+   python grounding.py smoke   # Experiment B: check against the pilot
+   python grounding.py run     # about 20 minutes on an RTX 4070 Ti SUPER
+   python plot_grounding.py
+   ```
  
 ## Credits
  
