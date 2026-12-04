@@ -1,0 +1,10 @@
+# Main packages used in this repository (Python 3.13)
+torch
+torchvision
+diffusers
+transformers
+numpy
+scipy
+pillow
+matplotlib
+jupyter
