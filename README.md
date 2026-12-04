@@ -11,6 +11,7 @@ This repository contains work related to diffusion models that I completed in th
 | [`3_blur_exploration/`](3_blur_exploration/) | My exploration beyond the course notebooks: checking the team's blur scorer, and my rewrite of grounded self-attention + NA-RFM for background blur in Stable Diffusion. |
 | [`report/`](report/) | [Final report](report/final_report.pdf) and checkpoint report (PDF). |
  
-Each folder has its own README that explains how to set up and reproduce every figure and table.
+Each folder has its own README with setup instructions and details on how the results were produced. Some
+experiments require additional code, model weights, or data.
 Experiments ran on Google Colab, DSMLP, and my own computer (Windows, RTX 4070 Ti SUPER).
  

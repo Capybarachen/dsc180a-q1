@@ -32,9 +32,11 @@ I rewrote the pilot code with AI assistance (`grounding.py`) and compared it wit
    ```bash
    git clone -b q2-pareto48 https://github.com/evelynzhang5/DSC180-Capstone.git
    ```
-2. **Install packages** (an NVIDIA GPU is needed for Experiment B): `pip install -r ../requirements.txt`
-3. **Create the reference images and masks** with the pilot scripts. See [`archive/README.md`](archive/README.md).
-4. **Set the paths** in `config.py`: `CAPSTONE` (the repository from step 1) and `P48_OUT` (the output folder from step 3).
+2. **Install the packages** (an NVIDIA GPU is needed for Experiment B): `pip install -r ../requirements.txt`
+3. **Create the reference images and masks** with the pilot scripts. They are generated from fixed prompts and
+   seeds, so they do not need to be downloaded. See [`archive/README.md`](archive/README.md).
+4. **Set the paths** in `config.py`: `CAPSTONE` (the repository from step 1) and `P48_OUT` (the output folder
+   from step 3).
 5. **Run:**
    ```bash
    python calibrate.py         # Experiment A
@@ -43,7 +45,10 @@ I rewrote the pilot code with AI assistance (`grounding.py`) and compared it wit
    python grounding.py run     # about 20 minutes on an RTX 4070 Ti SUPER
    python plot_grounding.py
    ```
- 
+
+The results I got are already in `results/` and `figures/`, so the plots can be checked without rerunning
+the experiments.
+
 ## Credits
  
 The blur scorer, the post-processing blur, Stable Diffusion loading, the NA-RFM hook, the blur direction and the NA filters are from Evelyn Zhang's code. I designed both experiments and wrote the main parts of `calibrate.py`, `plot.py`, `grounding.py` and `plot_grounding.py` with AI assistance.
