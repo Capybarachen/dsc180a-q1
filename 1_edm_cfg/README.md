@@ -40,17 +40,17 @@ Open the notebook and choose Run All. Figures will appear in each output.
 
 | Report | File | Made by |
 |---|---|---|
-| Figure 1 | `p1_uncond_samples.png` | `cifar10_edm_lab.ipynb`, part 1 |
-| Figure 2 | `p1_trajectory_uncond.png` | `cifar10_edm_lab.ipynb`, part 1 ("Inside the sampler") |
-| Figure 3 | `p2_cond_samples.png` | `cifar10_edm_lab.ipynb`, part 2 |
-| Figure 4 | `p3_cfg_cat.png` | `cifar10_edm_lab.ipynb`, part 3 |
-| Figures 5, 6 | `p3_trajectory_cat_w1.png`, `p3_trajectory_cat_w4.png` | `cifar10_edm_lab.ipynb`, part 3 ("Your turn" cell) |
-| Table 2, Figure 7 | `p5_cfg_sweep.png` | `cifar10_edm_lab.ipynb`, part 5 (1,000 images per w) |
-| Figure 8 | `p6_loss_fid.png` | `cifar10_edm_lab.ipynb`, part 6 |
-| Figures 9, 10 | `p6_nearest_n100.png`, `p6_nearest_n1000.png` | `cifar10_edm_lab.ipynb`, part 6 |
-| Figures 11, 12 | `p6_cfg_n100.png`, `p6_cfg_n1000.png` | `cifar10_edm_lab.ipynb`, part 6 |
-| Table 3, Figure 13 | `mnist_samples.png` | `mnist_cfg.ipynb`, evaluation cell |
-| Figure 14 | `full_run_loss_fid.png` | Full EDM training run (below) |
+| Figure 1 | `p1_trajectory_uncond.png` | `cifar10_edm_lab.ipynb`, part 1 ("Inside the sampler") |
+| Figure 2 | `p3_cfg_cat.png` | `cifar10_edm_lab.ipynb`, part 3 |
+| Figure 3 | `p6_loss_fid.png` | `cifar10_edm_lab.ipynb`, part 6 |
+| Figure 4 | `full_run_loss_fid.png` | Full EDM training run (below) |
+| Figure 10 | `p1_uncond_samples.png` | `cifar10_edm_lab.ipynb`, part 1 |
+| Figure 11 | `p2_cond_samples.png` | `cifar10_edm_lab.ipynb`, part 2 |
+| Figures 12, 13 | `p3_trajectory_cat_w1.png`, `p3_trajectory_cat_w4.png` | `cifar10_edm_lab.ipynb`, part 3 ("Your turn" cell) |
+| Table 2, Figure 14 | `p5_cfg_sweep.png` | `cifar10_edm_lab.ipynb`, part 5 (1,000 images per w) |
+| Figures 15, 16 | `p6_nearest_n100.png`, `p6_nearest_n1000.png` | `cifar10_edm_lab.ipynb`, part 6 |
+| Figures 17, 18 | `p6_cfg_n100.png`, `p6_cfg_n1000.png` | `cifar10_edm_lab.ipynb`, part 6 |
+| Table 3, Figure 19 | `mnist_samples.png` | `mnist_cfg.ipynb`, evaluation cell |
 
 **Full EDM training run (Figure 14).** 
 I executed the command displayed in the "Encouraged" section of the CIFAR-10 notebook on DSMLP and trained for about 22 hours. When the container stopped after 6 hours, I used --resume to continue training.
