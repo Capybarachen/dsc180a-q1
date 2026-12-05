@@ -42,7 +42,7 @@ I rewrote the pilot code with AI assistance (`grounding.py`) and compared it wit
 4. **Create the reference images and masks** with the pilot scripts. They are generated from fixed prompts and
    seeds, so they do not need to be downloaded. See [`archive/README.md`](archive/README.md).
 5. **Set the paths** in `config.py`: `CAPSTONE` (the repository from step 1) and `P48_OUT` (the output folder
-   from step 3).
+   from step 4).
 6. **Run:**
    ```bash
    python calibrate.py         # Experiment A
