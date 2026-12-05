@@ -1,7 +1,7 @@
 # Replicating NA-RFM on CIFAR-10 (Table 2)
 
 Po-Hua Chen · DSC 180A D32 · Replication of Table 2 in Wang, Belkin and Wang (2026),
-[General and Efficient Steering of Diffusion Models](https://arxiv.org/abs/2602.11395).
+[General and Efficient Steering of Unconditional Diffusion Models](https://arxiv.org/abs/2602.11395).
 
 ## Environment Setup
 
