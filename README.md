@@ -1,6 +1,6 @@
 # DSC 180A (Q1): Steering Diffusion Models
  
-Po-Hua Chen · Mentors: Yusu Wang, Qingsong Wang · UC San Diego, Fall 2026
+Po-Hua Chen · DSC 180A Section D32 · Mentors: Yusu Wang, Qingsong Wang · UC San Diego, Fall 2026
  
 This repository contains work related to diffusion models that I completed in the first quarter (Q1), including how models generate images, how to guide models to generate images of specific classes, and how to evaluate the generated results.
  
