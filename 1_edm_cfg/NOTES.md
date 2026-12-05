@@ -24,7 +24,7 @@ I would choose w = 1.5. Almost every picture shows the requested class (98.7%), 
 
 What each measure misses: label accuracy only checks whether the classifier identifies the correct category and does not check the quality or diversity of the pictures. The accuracy rate at w = 4 is still 98.9%, but the pictures are oversaturated and look like cartoons. FID does not consider labels, so it cannot determine whether the picture matches the requested class. FID_class uses only 100 pictures per category, so the results are noisy, and the value is much higher than the overall FID.
 
-These measures can't show that the pictures look like cartoons when w = 4. I can only see this from Figure 4 in the report.
+These measures can't show that the pictures look like cartoons when w = 4. I can only see this from Figure 2 in the report.
 
 ## Next steps
 
