@@ -52,7 +52,7 @@ Open the notebook and choose Run All. Figures will appear in each output.
 | Figures 17, 18 | `p6_cfg_n100.png`, `p6_cfg_n1000.png` | `cifar10_edm_lab.ipynb`, part 6 |
 | Table 3, Figure 19 | `mnist_samples.png` | `mnist_cfg.ipynb`, evaluation cell |
 
-**Full EDM training run (Figure 14).** 
+**Full EDM training run (Figure 4).** 
 I executed the command displayed in the "Encouraged" section of the CIFAR-10 notebook on DSMLP and trained for about 22 hours. When the container stopped after 6 hours, I used --resume to continue training.
 
 
