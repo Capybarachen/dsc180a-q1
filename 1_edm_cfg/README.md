@@ -1,4 +1,4 @@
-#EDM and CFG on CIFAR-10 and MNIST
+# EDM and CFG on CIFAR-10 and MNIST
 
 This is code for my assignment 1 checkpoint. I use NVIDIA's pre-trained EDM model to generate CIFAR-10 pictures, and guide the generation using conditioning and classifier-free guidance (CFG) to control the generated content. I use label accuracy and FID to evaluate the results, and I also use CIFAR-10 and MNIST to train small CFG models.
 
